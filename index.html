@@ -1,0 +1,341 @@
+#html
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous">
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduBoard – Student Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+    <!-- Sidebar -->
+    <nav>
+        <h2>EduBoard</h2>
+        <ul>
+            <li><a href="#"><i class="fa-solid fa-house"></i> Dashboard</a></li>
+            <li><a href="#"><i class="fa-solid fa-book"></i> Subjects</a></li>
+            <li><a href="#"><i class="fa-solid fa-calendar-check"></i> Attendance</a></li>
+            <li><a href="#"><i class="fa-solid fa-user"></i> Profile</a></li>
+            <li><a href="#"><i class="fa-solid fa-gear"></i> Settings</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main -->
+    <main>
+        <!-- Header -->
+        <header>
+            <h1>Welcome, John Doe</h1>
+            <div class="profile">
+                <i class="fa-solid fa-bell"></i>
+                <img src="https://via.placeholder.com/40" alt="Student Avatar">
+            </div>
+        </header>
+
+        <!-- Cards -->
+        <section class="cards">
+            <div class="card">
+                <h3>GPA</h3>
+                <p>3.8</p>
+            </div>
+            <div class="card">
+                <h3>Attendance</h3>
+                <p>92%</p>
+            </div>
+            <div class="card">
+                <h3>Assignments Due</h3>
+                <p>3</p>
+            </div>
+            <div class="card">
+                <h3>Total Credits</h3>
+                <p>24</p>
+            </div>
+        </section>
+
+        <!-- Progress Table -->
+        <section class="progress-table">
+            <h3>Subject Progress</h3>
+            <table>
+                <tr>
+                    <th>Subject</th>
+                    <th>Completion</th>
+                </tr>
+                <tr>
+                    <td>Mathematics</td>
+                    <td>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 80%;"></div>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Physics</td>
+                    <td>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 60%;"></div>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Computer Science</td>
+                    <td>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 90%;"></div>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Deadlines -->
+        <section class="deadlines">
+            <h3>Upcoming Deadlines</h3>
+            <div class="deadline-item">
+                <span class="badge">20 Aug</span>
+                <p>Math Assignment - Calculus</p>
+            </div>
+            <div class="deadline-item">
+                <span class="badge">25 Aug</span>
+                <p>Physics Lab Report</p>
+            </div>
+            <div class="deadline-item">
+                <span class="badge">30 Aug</span>
+                <p>Computer Science Project</p>
+            </div>
+        </section>
+
+        <!-- Profile Info -->
+        <section class="profile-card">
+            <h3>Student Profile</h3>
+            <p><strong>Name:</strong> John Doe</p>
+            <p><strong>Roll No:</strong> 21CS1005</p>
+            <p><strong>Email:</strong> john.doe@email.com</p>
+            <p><strong>College:</strong> ABC University</p>
+            <p><strong>Department:</strong> Computer Science</p>
+        </section>
+    </main>
+</body>
+
+
+
+  #css 
+  @import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+/* ---------- RESET ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    display: flex;
+    min-height: 100vh;
+    background: #f4f6fb;
+    color: #333;
+}
+
+/* ---------- SIDEBAR ---------- */
+nav {
+    width: 220px;
+    background: #1e3a8a;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    position: fixed;
+    top: 0;
+    bottom: 0;
+}
+
+nav h2 {
+    margin-bottom: 30px;
+    font-size: 22px;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    flex: 1;
+}
+
+nav ul li {
+    margin: 18px 0;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+nav ul li a:hover {
+    color: #a5b4fc;
+}
+
+/* ---------- MAIN AREA ---------- */
+main {
+    margin-left: 220px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ---------- HEADER ---------- */
+header {
+    background: #fff;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.profile img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+/* ---------- OVERVIEW CARDS ---------- */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.card h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.card p {
+    font-size: 16px;
+    font-weight: bold;
+    color: #1e3a8a;
+}
+
+/* ---------- PROGRESS TABLE ---------- */
+.progress-table {
+    background: #fff;
+    margin: 20px;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.progress-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.progress-table th,
+.progress-table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+.progress-bar {
+    background: #e5e7eb;
+    border-radius: 20px;
+    overflow: hidden;
+    height: 12px;
+    width: 100%;
+}
+
+.progress {
+    height: 100%;
+    background: #1e3a8a;
+}
+
+/* ---------- DEADLINES ---------- */
+.deadlines {
+    background: #fff;
+    margin: 20px;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.deadline-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 12px;
+}
+
+.badge {
+    background: #1e3a8a;
+    color: #fff;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+    min-width: 70px;
+    text-align: center;
+}
+
+/* ---------- PROFILE CARD ---------- */
+.profile-card {
+    background: #fff;
+    margin: 20px;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.profile-card h3 {
+    margin-bottom: 15px;
+}
+
+.profile-card p {
+    margin: 6px 0;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 768px) {
+    nav {
+        position: relative;
+        width: 100%;
+        flex-direction: row;
+        justify-content: space-around;
+        height: auto;
+    }
+
+    main {
+        margin-left: 0;
+    }
+
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+}
+</html>
